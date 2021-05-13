@@ -11,7 +11,7 @@ To use the WhatsApp Blur theme:
 
 3. The raw _whatsapp-blur.user.styl_ file is open in the browser, Stylus will open a new tab showing some basic information & options: 
 
-> ![Stylus information](https://user-images.githubusercontent.com/20738487/85624397-84dfae00-b672-11ea-8aa5-cb27021349a8.png)
+> ![Stylus information]()
 
 4. Click on “Install style” to initially install the style. Optionally you can check "Check for updates" checkbox if you want the style to be automatically update.
 
