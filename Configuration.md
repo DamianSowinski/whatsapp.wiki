@@ -49,7 +49,7 @@
 
 
 
-## [](#how-customize-style) How customize style
+## <a name="how-customize-style"></a>How customize style
 
 1. Click on the Stylus extension icon.
 2. Make sure a checkbox is checked.
@@ -57,21 +57,21 @@
 
 ![configure](https://raw.githubusercontent.com/DamianSowinski/whatsapp/master/images/doc-style-select-dialog.png)
 
-## [](#general-options) General options
+## <a name="general-options"></a>General options
 
-## [](#general-options) Sizing options
+## <a name="general-options"></a>Sizing options
 
-## [](#general-options) Colours options
-
-
-## [](#presets-settings) Presets settings
-
-### [](#preset-default) Default
-### [](#preset-spring) Spring
-### [](#preset-summer) Summer
-### [](#preset-winter) Winter
-### [](#preset-dream) Dream
-### [](#preset-office) Office
+## <a name="general-options"></a>Colours options
 
 
-## [](#additional-backgrounds) Additional backgrounds
+## <a name="presets-settings"></a>Presets settings
+
+### <a name="preset-default"></a>Default
+### <a name="preset-spring"></a>Spring
+### <a name="preset-summer"></a>Summer
+### <a name="preset-winter"></a>Winter
+### <a name="preset-dream"></a>Dream
+### <a name="preset-office"></a>Office
+
+
+## <a name="additional-backgrounds"></a> Additional backgrounds
