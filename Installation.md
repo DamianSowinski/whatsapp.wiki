@@ -1,4 +1,4 @@
-To use WhatsApp Blur theme:
+To use the WhatsApp Blur theme:
  
 1. Install the _UserStyle manager_ that supports installing UserCSS userstyle.
 > * [Google Chrome](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)
@@ -17,4 +17,6 @@ To use WhatsApp Blur theme:
 
 5. If the installation is successful, it will be followed by the text “Style Installed”. Once installed, you will be redirected to Stylus’ editor page. Close it and the installation is finished.
 
-To configure theme - go to Configuration page.
+***
+
+To configure the WhatsApp Blur theme - go to Configuration page.
