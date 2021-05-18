@@ -1,17 +1,17 @@
-To use the WhatsApp Blur theme:
- 
+To use the WhatsApp blur theme:
+
 1. Install the _UserStyle manager_ that supports installing UserCSS userstyle.
 > * [Google Chrome](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)
 > * [Mozilla Firefox](https://addons.mozilla.org/en-US/firefox/addon/styl-us/)
 > * [Opera](https://addons.opera.com/en/extensions/details/stylus/)
 
-2. Install the WhatsApp Blur UserStyle, click on the button below:  
+2. Install the WhatsApp Blur UserStyle, click on the button below:
 
->![Version](https://img.shields.io/static/v1?label=Install%20with&message=stylus&color=teal&logo=stylus)
+>[![Version](https://img.shields.io/static/v1?label=Install%20with&message=stylus&color=teal&logo=stylus)]()
 
-3. The raw _whatsapp-blur.user.styl_ file is open in the browser, Stylus will open a new tab showing some basic information & options: 
+3. The raw _whatsapp-blur.user.styl_ file is open in the browser, Stylus will open a new tab showing some basic information & options:
 
-> ![Stylus information](https://raw.githubusercontent.com/DamianSowinski/whatsapp/master/images/docs-installation-screen.png)
+> ![Stylus information](https://raw.githubusercontent.com/DamianSowinski/whatsapp/master/images/doc/doc-installation-screen.png)
 
 4. Click on “Install style” to initially install the style. Optionally you can check "Check for updates" checkbox if you want the style to be automatically update.
 
@@ -19,4 +19,4 @@ To use the WhatsApp Blur theme:
 
 ***
 
-To configure the WhatsApp Blur theme - go to Configuration page.
+To configure the WhatsApp Blur theme - go to [configuration page](https://github.com/DamianSowinski/whatsapp/wiki/Configuration).
