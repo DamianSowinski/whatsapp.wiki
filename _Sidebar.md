@@ -1,4 +1,5 @@
 * [Home](https://github.com/DamianSowinski/whatsapp/wiki)
+* [FAQ](https://github.com/DamianSowinski/whatsapp/wiki/FAQ)
 * [Installation](https://github.com/DamianSowinski/whatsapp/wiki/Installation)
 * [Configuration](https://github.com/DamianSowinski/whatsapp/wiki/Configuration)
 * [Changelog](https://github.com/DamianSowinski/whatsapp/wiki/Changelog)
