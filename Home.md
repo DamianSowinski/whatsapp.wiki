@@ -1,7 +1,7 @@
 # WhatsApp blur theme
 
 [![Version](https://img.shields.io/badge/Version-1.0.0-blue)](https://github.com/DamianSowinski/whatsapp/wiki/Changelog)
-[![Version](https://img.shields.io/static/v1?label=Install%20with&message=stylus&color=teal&logo=stylus)]()
+[![Version](https://img.shields.io/static/v1?label=Install%20with&message=stylus&color=teal&logo=stylus)](https://raw.githubusercontent.com/DamianSowinski/whatsapp/master/whatsapp-blur.user.styl)
 ![Version](https://img.shields.io/static/v1?label=License&message=MIT&color=green)
 
 _WhatsApp Blur theme_ is a custom UserCSS stylesheet made for the [Stylus](https://github.com/openstyles/stylus) web extension. 
