@@ -5,7 +5,7 @@
 ![Version](https://img.shields.io/static/v1?label=License&message=MIT&color=green)
 
 _WhatsApp Blur theme_ is a custom UserCSS stylesheet made for the [Stylus](https://github.com/openstyles/stylus) web extension. 
-It's allow customize many parts of appearance of the _WhatsApp Web _app including windows sizing, colours and layout. 
+It's allow customize many parts of appearance of the _WhatsApp Web_ app including windows sizing, colours and layout. 
 It's also possible to select one of 7 ready presets.
 
 Do you have a question or you want report a bug? 
