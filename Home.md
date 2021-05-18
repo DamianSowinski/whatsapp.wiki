@@ -8,7 +8,7 @@ _WhatsApp Blur theme_ is a custom UserCSS stylesheet made for the [Stylus](https
 It's allow customize many parts of appearance of the _WhatsApp Web_ app including windows sizing, colours and layout. 
 It's also possible to select one of 7 ready presets.
 
-Do you have a question or you want report a bug? 
+If you have a question or you want report a bug: 
 * check [FAQ](https://github.com/DamianSowinski/whatsapp/wiki/FAQ)
 * send me an [e-mail](mailto:damian.sowinski@hotmail.com?subject=Question%20about%20WhatsApp%20blur%20theme&body=Your%20Browser%3A%20%0DDescription%3A%20%0DScreenshot%20%28optional%29%3A%20%0D)
 
