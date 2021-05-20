@@ -144,7 +144,6 @@ Item              | Description
 ----------------- | -----------------
 Default value     | `32px`
 Available values  | `4px` -  `128px`
-***Notice:***     | This option works only when the [separate contacts](#separate-contacts) option is ON 
 Preview           | ![presets](https://raw.githubusercontent.com/DamianSowinski/whatsapp/master/images/doc/doc-height-offset-chat.gif)
 
 
