@@ -1,4 +1,10 @@
-## <a name="v1-0-1"></a>1.0.0 [2021-06-08]
+## <a name="v1-0-2"></a>1.0.2 [2023-04-02]
+- fix display separate contact list , 
+- fix display tabs icon color and group icon text color in emoji popup window
+- fix display color in select contact tags popup window
+- add rounded corner in emoji popup window
+
+## <a name="v1-0-1"></a>1.0.1 [2021-06-08]
 Fix avatar size in "Reduce contacts" mode.
 
 
