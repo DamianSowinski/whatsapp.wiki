@@ -1,5 +1,8 @@
+## <a name="v1-0-2"></a>1.0.2 [2023-12-27]
+- adjust style to new whatsapp version,
+
 ## <a name="v1-0-2"></a>1.0.2 [2023-04-02]
-- fix display separate contact list , 
+- fix display separate contact list ,
 - fix display tabs icon color and group icon text color in emoji popup window
 - fix display color in select contact tags popup window
 - add rounded corner in emoji popup window
