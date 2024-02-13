@@ -1,4 +1,7 @@
-## <a name="v1-0-2"></a>1.0.2 [2023-12-27]
+## <a name="v1-0-4"></a>1.0.4 [2024-02-13]
+- fix blocked image background by CRS,
+
+## <a name="v1-0-3"></a>1.0.3 [2023-12-27]
 - adjust style to new whatsapp version,
 
 ## <a name="v1-0-2"></a>1.0.2 [2023-04-02]
